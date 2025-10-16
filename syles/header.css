@@ -20,6 +20,13 @@ header .container {
 }
 
 #profile h1 {
+  width: 176px;
+  height: 176px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+#profile h1 {
   font: var(--text-lg);
   color: var(--text-color);
   margin-bottom: 8px;
